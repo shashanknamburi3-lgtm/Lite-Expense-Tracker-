@@ -1,0 +1,1 @@
+<%@ taglib prefix="c" uri="jakarta.tags.core" %><header class="topbar"><a class="brand" href="/expenses"><b>p</b> Pennywise</a><span>Hi, <strong><c:out value="${userName}"/></strong></span><form method="post" action="/logout"><button class="quiet">Log out</button></form></header>
