@@ -10,8 +10,9 @@ public class Expense {
  @Column(nullable=false,precision=12,scale=2) private BigDecimal amount;
  @Column(name="expense_date",nullable=false) private LocalDate expenseDate;
  @Column(length=240) private String note;
+ @Column(name="payment_method",nullable=false,length=20) private String paymentMethod;
  protected Expense() {}
- public Expense(ExpenseUser user,Category category,BigDecimal amount,LocalDate date,String note){this.user=user;this.category=category;this.amount=amount;this.expenseDate=date;this.note=note;}
- public void update(Category category,BigDecimal amount,LocalDate date,String note){this.category=category;this.amount=amount;this.expenseDate=date;this.note=note;}
- public Long getId(){return id;} public Category getCategory(){return category;} public BigDecimal getAmount(){return amount;} public LocalDate getExpenseDate(){return expenseDate;} public String getNote(){return note;}
+ public Expense(ExpenseUser user,Category category,BigDecimal amount,LocalDate date,String note,String paymentMethod){this.user=user;this.category=category;this.amount=amount;this.expenseDate=date;this.note=note;this.paymentMethod=paymentMethod;}
+ public void update(Category category,BigDecimal amount,LocalDate date,String note,String paymentMethod){this.category=category;this.amount=amount;this.expenseDate=date;this.note=note;this.paymentMethod=paymentMethod;}
+ public Long getId(){return id;} public Category getCategory(){return category;} public BigDecimal getAmount(){return amount;} public LocalDate getExpenseDate(){return expenseDate;} public String getNote(){return note;} public String getPaymentMethod(){return paymentMethod;}
 }
